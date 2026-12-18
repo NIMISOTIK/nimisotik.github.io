@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIMISOTIK — геймер и программист</title>
+  <meta name="description" content="Сайт NIMISOTIK: игры, программирование, соцсети и проекты.">
+  <style>
+    :root {
+      --bg: #0b0b17;
+      --card: #14142b;
+      --line: #2a2a52;
+      --text: #e8e8ff;
+      --muted: #9a9bc4;
+      --a: #7c5cff;
+      --b: #00e1ff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Верхнее меню */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 6vw;
+      background: rgba(11, 11, 23, 0.85);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .logo { font-weight: 800; letter-spacing: 3px; color: var(--b); }
+    nav a { margin-left: 20px; color: var(--muted); transition: color .2s; }
+    nav a:hover { color: #fff; }
+
+    section { padding: 80px 6vw; max-width: 1100px; margin: 0 auto; }
+    h2 { font-size: 2rem; margin-bottom: 28px; }
+    h2 span { color: var(--a); }
+
+    /* Главный экран */
+    .hero {
+      min-height: 90vh; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center;
+      background: radial-gradient(circle at 50% 30%, #1c1850 0%, var(--bg) 65%);
+      max-width: none;
+    }
+    .hero h1 {
+      font-size: clamp(3rem, 10vw, 7rem);
+      letter-spacing: 6px;
+      background: linear-gradient(90deg, var(--a), var(--b));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { font-size: 1.3rem; color: var(--muted); margin-top: 10px; }
+    .btn {
+      display: inline-block; margin-top: 30px; padding: 12px 30px;
+      border-radius: 30px; font-weight: 700;
+      background: linear-gradient(90deg, var(--a), var(--b)); color: #000;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(124, 92, 255, .5); }
+
+    /* Карточки */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 22px; transition: transform .2s, border-color .2s;
+    }
+    .card:hover { transform: translateY(-5px); border-color: var(--a); }
+    .card h3 { margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: .95rem; }
+    .emoji { font-size: 2rem; display: block; margin-bottom: 8px; }
+
+    .about p { max-width: 700px; color: var(--muted); font-size: 1.1rem; }
+
+    footer { text-align: center; padding: 30px; color: var(--muted); border-top: 1px solid var(--line); }
+    @media (max-width: 600px) { nav a { margin-left: 12px; font-size: .9rem; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NIMISOTIK</div>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#games">Игры</a>
+      <a href="#socials">Соцсети</a>
+      <a href="#projects">Проекты</a>
+    </nav>
+  </header>
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero">
+    <h1>NIMISOTIK</h1>
+    <p>Геймер • Программист • Создаю моды и код</p>
+    <a class="btn" href="#socials">Мои соцсети</a>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section id="about" class="about">
+    <h2>Обо <span>мне</span></h2>
+    <p>
+      Привет! Меня зовут Богдан, в сети я NIMISOTIK. Занимаюсь программированием
+      и люблю игры. Мне интересно не только играть, но и то, как всё устроено
+      внутри: разработка, моды и техническая сторона. Ещё люблю решать задачи,
+      например на проценты.
+    </p>
+  </section>
+
+  <!-- ИГРЫ -->
+  <section id="games">
+    <h2>Мои <span>игры</span></h2>
+    <div class="grid">
+      <div class="card"><span class="emoji">🎯</span><h3>Fortnite</h3><p>Билды, бои и новые сезоны.</p></div>
+      <div class="card"><span class="emoji">🔫</span><h3>PUBG</h3><p>Тактика и выживание до последнего.</p></div>
+      <div class="card"><span class="emoji">⛏️</span><h3>Minecraft</h3><p>Строю, играю и делаю моды.</p></div>
+      <div class="card"><span class="emoji">🧱</span><h3>Roblox</h3><p>Играю и разбираюсь в разработке.</p></div>
+    </div>
+  </section>
+
+  <!-- СОЦСЕТИ -->
+  <section id="socials">
+    <h2>Мои <span>соцсети</span></h2>
+    <div class="grid">
+      <!-- Замени # на свои ссылки -->
+      <a class="card" href="#" target="_blank" rel="noopener"><span class="emoji">💬</span><h3>Discord</h3><p>Заходи в мой сервер</p></a>
+      <a class="card" href="#" target="_blank" rel="noopener"><span class="emoji">▶️</span><h3>YouTube</h3><p>Видео и стримы</p></a>
+      <a class="card" href="#" target="_blank" rel="noopener"><span class="emoji">🎮</span><h3>Twitch</h3><p>Играем вместе в прямом эфире</p></a>
+      <a class="card" href="#" target="_blank" rel="noopener"><span class="emoji">🎵</span><h3>TikTok</h3><p>Короткие клипы</p></a>
+      <a class="card" href="#" target="_blank" rel="noopener"><span class="emoji">✈️</span><h3>Telegram</h3><p>Новости и общение</p></a>
+      <a class="card" href="#" target="_blank" rel="noopener"><span class="emoji">💻</span><h3>GitHub</h3><p>Мой код и проекты</p></a>
+    </div>
+  </section>
+
+  <!-- ПРОЕКТЫ -->
+  <section id="projects">
+    <h2>Мои <span>проекты</span></h2>
+    <div class="grid">
+      <!-- Замени на свои проекты -->
+      <div class="card"><span class="emoji">🚧</span><h3>Этот сайт</h3><p>Мой личный геймерский сайт на GitHub Pages.</p></div>
+      <div class="card"><span class="emoji">🐍</span><h3>Проект на Python</h3><p>Скоро здесь появится мой код.</p></div>
+      <div class="card"><span class="emoji">🧩</span><h3>Мод / скрипт</h3><p>Добавлю, когда закончу.</p></div>
+    </div>
+  </section>
+
+  <footer>© 2026 NIMISOTIK. Сделано с кодом и любовью к играм.</footer>
+
+</body>
+</html>
