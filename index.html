@@ -75,6 +75,34 @@
     .card p { color: var(--muted); font-size: .95rem; }
     .emoji { font-size: 2rem; display: block; margin-bottom: 8px; }
 
+    /* Раскрывающиеся карточки игр */
+    details.card { cursor: pointer; }
+    details.card summary { list-style: none; outline: none; }
+    details.card summary::-webkit-details-marker { display: none; }
+    details.card summary::after {
+      content: "Нажми, чтобы открыть ▾";
+      display: block; margin-top: 8px; font-size: .8rem; color: var(--b);
+    }
+    details.card[open] summary::after { content: "Свернуть ▴"; }
+    details.card[open] { border-color: var(--a); }
+    .nick {
+      margin-top: 14px; padding: 10px 14px; border-radius: 10px;
+      background: #0b0b17; border: 1px dashed var(--a);
+      color: #fff; font-weight: 700; letter-spacing: 1px;
+    }
+    .nick small { display: block; color: var(--muted); font-weight: 400; letter-spacing: 0; }
+    .binds { margin-top: 14px; }
+    .binds h4 { font-size: .9rem; color: var(--muted); font-weight: 400; margin-bottom: 8px; }
+    .bind {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 8px 12px; margin-bottom: 6px; border-radius: 8px;
+      background: #0b0b17; border: 1px solid var(--line); font-size: .95rem;
+    }
+    .key {
+      padding: 2px 12px; border-radius: 6px; font-weight: 700; color: #000;
+      background: linear-gradient(90deg, var(--a), var(--b));
+    }
+
     .about p { max-width: 700px; color: var(--muted); font-size: 1.1rem; }
 
     footer { text-align: center; padding: 30px; color: var(--muted); border-top: 1px solid var(--line); }
@@ -115,10 +143,38 @@
   <section id="games">
     <h2>Мои <span>игры</span></h2>
     <div class="grid">
-      <div class="card"><span class="emoji">🎯</span><h3>Fortnite</h3><p>Билды, бои и новые сезоны.</p></div>
-      <div class="card"><span class="emoji">🔫</span><h3>PUBG</h3><p>Тактика и выживание до последнего.</p></div>
-      <div class="card"><span class="emoji">⛏️</span><h3>Minecraft</h3><p>Строю, играю и делаю моды.</p></div>
-      <div class="card"><span class="emoji">🧱</span><h3>Roblox</h3><p>Играю и разбираюсь в разработке.</p></div>
+      <details class="card">
+        <summary><span class="emoji">🎯</span><h3>Fortnite</h3></summary>
+        <p>Билды, бои и новые сезоны.</p>
+        <div class="nick"><small>Мой ник:</small>NIMISOTIK29</div>
+        <div class="binds">
+          <h4>Мои настройки управления:</h4>
+          <div class="bind"><span>Присед</span><span class="key">P</span></div>
+          <div class="bind"><span>Строительство</span><span class="key">Й</span></div>
+          <div class="bind"><span>Доп. кнопка мыши</span><span class="key">Мышь 4</span></div>
+          <div class="bind"><span>Доп. кнопка мыши</span><span class="key">Мышь 5</span></div>
+        </div>
+      </details>
+      <details class="card">
+        <summary><span class="emoji">🔫</span><h3>PUBG</h3></summary>
+        <p>Тактика и выживание до последнего.</p>
+        <div class="nick"><small>Мой ник:</small>betred</div>
+      </details>
+      <details class="card">
+        <summary><span class="emoji">⛏️</span><h3>Minecraft</h3></summary>
+        <p>Строю, играю и делаю моды.</p>
+        <div class="nick"><small>Мой ник:</small>NIMIsotik</div>
+        <div class="binds">
+          <h4>Мои настройки управления:</h4>
+          <div class="bind"><span>Бег</span><span class="key">Й</span></div>
+          <div class="bind"><span>Присед</span><span class="key">К</span></div>
+        </div>
+      </details>
+      <details class="card">
+        <summary><span class="emoji">🧱</span><h3>Roblox</h3></summary>
+        <p>Играю и разбираюсь в разработке.</p>
+        <div class="nick"><small>Мой ник:</small>Kharkovskiy</div>
+      </details>
     </div>
   </section>
 
